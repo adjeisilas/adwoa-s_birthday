@@ -112,6 +112,7 @@ const birthday = {
     { src: "/media/videos/campus-hello.mp4", caption: "campus hello" },
     { src: "/media/videos/black-top.mp4", caption: "that pout" },
     { src: "/media/videos/leopard-top.mp4", caption: "hey you" },
+    { src: "/media/videos/me&you.mp4", caption: "Us in the video 😘🤣" },
   ] as { src: string; caption?: string }[],
 
   /* --- The letter inside the envelope. Each item is a paragraph. --- */
@@ -137,8 +138,8 @@ const birthday = {
   gift: {
     title: "One more thing…",
     hint: "scratch the gold",
-    reveal: "Dinner. Saturday, 7pm.",
-    lines: ["Wear the dress you've been saving.", "I'll pick you up. Don't be late (you will be)."],
+    reveal: "Dinner.",
+    lines: ["Since you won't be available to join me for dinner on Saturday, 19th December", "I promise to take you somewhere special and surprising in the New Year. (And yes, you will be there!😘)."],
   },
 
   /* --- "Open when…" letters she can come back to any time after her birthday --- */
