@@ -90,7 +90,7 @@ const birthday = {
     { src: "/media/photos/close-up.jpg", caption: "this face" },
     { src: "/media/photos/sunday-best.jpg", caption: "Couples with the best style" },
     { src: "/media/photos/flower-dress.jpg", caption: "mwah, to you" },
-    { src: "/media/photos/peace.jpg", caption: "peace & love" },
+    { src: "/media/photos/peace.jpg", caption: "When she's shy to look into your eyes 🤣🤣💔" },
     { src: "/media/photos/knust.jpg", caption: "KNUST girl" },
     { src: "/media/photos/looking-away.jpg", caption: "caught you looking away" },
   ],
