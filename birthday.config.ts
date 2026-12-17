@@ -18,7 +18,7 @@ const birthday = {
 
   /* --- How the link looks when you send it on WhatsApp / Telegram --- */
   linkPreview: {
-    name: "", // name on the preview card; empty = herName. A shorter name looks nicer.
+    name: "Mi Cielo 😘", // name on the preview card; empty = herName. A shorter name looks nicer.
     line: "a little something, made just for you",
   },
 
@@ -34,7 +34,7 @@ const birthday = {
   ] as { date: string; text: string; photo?: string; blur?: number }[],
 
   /* --- Background music (optional). Put an mp3 in public/media/music. --- */
-  music: "", // e.g. "/media/music/our-song.mp3"
+  music: "/media/music/our-song.mp3", // e.g. "/media/music/our-song.mp3"
 
   /* --- Number of candles on the 3D cake --- */
   candles: 7,
@@ -107,12 +107,13 @@ const birthday = {
 
   /* --- Videos: put .mp4 files in public/media/videos (or paste a Supabase Storage link). Empty [] skips the page. --- */
   videos: [
+    { src: "/media/videos/our-first-date.mp4", caption: "Our first date" },
     { src: "/media/videos/leopard-dress.mp4", caption: "just talking" },
     { src: "/media/videos/pink-bow.mp4", caption: "pretty in pink" },
     { src: "/media/videos/campus-hello.mp4", caption: "campus hello" },
     { src: "/media/videos/black-top.mp4", caption: "that pout" },
     { src: "/media/videos/leopard-top.mp4", caption: "hey you" },
-    { src: "/media/videos/me&you.mp4", caption: "Us in the video 😘🤣" },
+    { src: "/media/videos/me&you.mp4", caption: "Us in the video" },
   ] as { src: string; caption?: string }[],
 
   /* --- The letter inside the envelope. Each item is a paragraph. --- */
@@ -139,7 +140,7 @@ const birthday = {
     title: "One more thing…",
     hint: "scratch the gold",
     reveal: "Dinner.",
-    lines: ["Since you won't be available to join me for dinner on Saturday, 19th December", "I promise to take you somewhere special and surprising in the New Year. (And yes, you will be there!😘)."],
+    lines: ["Since you won't be available to join me for dinner on Saturday, 19th December", "Bring up a day and where you think we should have it."],
   },
 
   /* --- "Open when…" letters she can come back to any time after her birthday --- */
